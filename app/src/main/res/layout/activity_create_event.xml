@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="40dp">
+
+        <!-- Botón regresar -->
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginTop="40dp"
+            android:layout_marginStart="16dp"
+            android:background="@drawable/bg_input_field"
+            android:src="@android:drawable/ic_media_previous"
+            android:tint="@color/white"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="52dp"
+            android:text="Crear Evento"
+            android:textColor="@color/white"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <EditText
+            android:id="@+id/etEventName"
+            android:layout_width="320dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="30dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="Nombre del evento"
+            android:paddingStart="20dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/gray_hint"
+            app:layout_constraintTop_toBottomOf="@id/tvTitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Ubicación + botón Maps -->
+        <EditText
+            android:id="@+id/etLocation"
+            android:layout_width="250dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="Ubicación"
+            android:paddingStart="20dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/gray_hint"
+            app:layout_constraintTop_toBottomOf="@id/etEventName"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/btnOpenMaps" />
+
+        <Button
+            android:id="@+id/btnOpenMaps"
+            android:layout_width="60dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/btn_primary"
+            android:text="📍"
+            android:textSize="20sp"
+            app:layout_constraintTop_toBottomOf="@id/etEventName"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/etLocation" />
+
+        <EditText
+            android:id="@+id/etDate"
+            android:layout_width="320dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="Fecha (DD/MM/AAAA)"
+            android:paddingStart="20dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/gray_hint"
+            app:layout_constraintTop_toBottomOf="@id/etLocation"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <EditText
+            android:id="@+id/etTime"
+            android:layout_width="320dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="Hora (HH:MM)"
+            android:paddingStart="20dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/gray_hint"
+            app:layout_constraintTop_toBottomOf="@id/etDate"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="320dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="Descripción del evento"
+            android:inputType="textMultiLine"
+            android:gravity="top"
+            android:paddingStart="20dp"
+            android:paddingTop="15dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/gray_hint"
+            app:layout_constraintTop_toBottomOf="@id/etTime"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Sección Invitados -->
+        <TextView
+            android:id="@+id/tvGuestsTitle"
+            android:layout_width="320dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Invitar personas"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/etDescription"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <EditText
+            android:id="@+id/etGuestEmail"
+            android:layout_width="250dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_input_field"
+            android:hint="Correo del invitado"
+            android:inputType="textEmailAddress"
+            android:paddingStart="20dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/gray_hint"
+            app:layout_constraintTop_toBottomOf="@id/tvGuestsTitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/btnAddGuest" />
+
+        <Button
+            android:id="@+id/btnAddGuest"
+            android:layout_width="60dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/btn_primary"
+            android:text="+"
+            android:textSize="22sp"
+            android:textColor="@color/white"
+            app:layout_constraintTop_toBottomOf="@id/tvGuestsTitle"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/etGuestEmail" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvGuests"
+            android:layout_width="320dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:layout_constraintTop_toBottomOf="@id/etGuestEmail"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <Button
+            android:id="@+id/btnSaveEvent"
+            android:layout_width="320dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/btn_primary"
+            android:text="Guardar Evento"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            app:layout_constraintTop_toBottomOf="@id/rvGuests"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

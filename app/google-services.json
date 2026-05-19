@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "71885905759",
+    "project_id": "appfiesta-21763",
+    "storage_bucket": "appfiesta-21763.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:71885905759:android:811906b9dee80386cee0ea",
+        "android_client_info": {
+          "package_name": "com.example.appfiesta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiD-oLGjguZKAwjbqjsFmEM7ORz8-qkKo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
